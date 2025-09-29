@@ -7,7 +7,7 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'Halfcopy',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/vgskye/halfcopy-docs' }],
+			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/vgskye/halfcopy' }],
 			sidebar: [
 				{
 					label: 'Guides',
