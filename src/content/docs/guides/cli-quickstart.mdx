@@ -1,0 +1,53 @@
+---
+title: CLI Quickstart
+description: A quickstart for getting started with halfcopy CLI.
+---
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+
+Here's how to send a file using halfcopy.
+
+## Install halfcopy
+
+Run the appropriate command from below, according to your OS:
+
+<Tabs>
+  <TabItem label="cargo">
+  ```sh
+  cargo install halfcopy
+  ```
+  </TabItem>
+  <TabItem label="Windows">
+  ```powershell
+  powershell -ExecutionPolicy Bypass -c "irm https://github.com/vgskye/halfcopy/releases/latest/download/halfcopy-installer.ps1 | iex"
+  ```
+  </TabItem>
+  <TabItem label="macOS/Linux">
+  ```sh
+  curl --proto '=https' --tlsv1.2 -LsSf https://github.com/vgskye/halfcopy/releases/latest/download/halfcopy-installer.sh | sh
+  ```
+  </TabItem>
+</Tabs>
+
+## Send a file
+Find a file you'd like to send, and run:
+```sh
+halfcopy send path/to/file
+```
+replace `path/to/file` with the path to the file you want to send!
+
+You'll see a four-word phrase appear on standard output. Note this down to get the file.
+
+## Get a file
+From a directory that does not contain a file with the same filename(possibly on another computer), run:
+```sh
+halfcopy recv your-four-word-phrase
+```
+replace `your-four-word-phrase` with the code you got earlier. This code is single-use and cannot be reused.
+
+You'll see a progress bar while the file is being transferred.
+
+## Stop sending the file
+Currently, `halfcopy send` does not terminate after the code is used up; to stop the transfer, press `Ctrl+C` and wait for it to shut down.
+:::note
+The GUI app automatically goes back to the main screen once sending is done; this is curretly not implemented for CLI.
+:::

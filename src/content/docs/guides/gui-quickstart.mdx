@@ -1,0 +1,87 @@
+---
+title: GUI Quickstart
+description: A quickstart for getting started with halfcopy GUI.
+---
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import { LinkButton } from '@astrojs/starlight/components';
+
+Here's how to send a file using halfcopy's GUI.
+
+## Install halfcopy
+
+Download and run one of the installers below:
+
+<Tabs>
+  <TabItem label="Windows">
+    <LinkButton
+      href="https://github.com/vgskye/halfcopy-gui/releases/download/v0.1.0/halfcopy-tauri_0.1.0_x64-setup.exe"
+      variant="primary"
+      icon="download"
+      iconPlacement="start"
+    >
+      Installer (.exe)
+    </LinkButton>
+    <LinkButton
+      href="https://github.com/vgskye/halfcopy-gui/releases/download/v0.1.0/halfcopy-tauri_0.1.0_x64_en-US.msi"
+      variant="secondary"
+      icon="download"
+      iconPlacement="start"
+    >
+      Installer (.msi)
+    </LinkButton>
+  </TabItem>
+  <TabItem label="macOS">
+    <LinkButton
+      href="https://github.com/vgskye/halfcopy-gui/releases/download/v0.1.0/halfcopy-tauri_0.1.0_aarch64.dmg"
+      variant="primary"
+      icon="download"
+      iconPlacement="start"
+    >
+      Apple Silicon (.dmg)
+    </LinkButton>
+    <LinkButton
+      href="https://github.com/vgskye/halfcopy-gui/releases/download/v0.1.0/halfcopy-tauri_0.1.0_x64.dmg"
+      variant="secondary"
+      icon="download"
+      iconPlacement="start"
+    >
+      Intel Mac (.dmg)
+    </LinkButton>
+  </TabItem>
+  <TabItem label="Linux">
+    <LinkButton
+      href="https://github.com/vgskye/halfcopy-gui/releases/download/v0.1.0/halfcopy-tauri_0.1.0_amd64.AppImage"
+      variant="primary"
+      icon="download"
+      iconPlacement="start"
+    >
+      AppImage
+    </LinkButton>
+    <LinkButton
+      href="https://github.com/vgskye/halfcopy-gui/releases/download/v0.1.0/halfcopy-tauri_0.1.0_x64.deb"
+      variant="secondary"
+      icon="download"
+      iconPlacement="start"
+    >
+      Debian/Ubuntu (.deb)
+    </LinkButton>
+    <LinkButton
+      href="https://github.com/vgskye/halfcopy-gui/releases/download/v0.1.0/halfcopy-tauri-0.1.0-1.x86_64.rpm"
+      variant="secondary"
+      icon="download"
+      iconPlacement="start"
+    >
+      Fedora/RHEL (.rpm)
+    </LinkButton>
+  </TabItem>
+</Tabs>
+
+## Send a file
+Open halfcopy, and select a file or directory.
+After some time, a code will appear.
+
+## Get a file
+Open halfcopy, and enter the code from earlier. This code is single-use and cannot be reused.
+Press Get to start the transfer.
+
+Once the transfer is complete, halfcopy will ask for the folder to save the file to.
